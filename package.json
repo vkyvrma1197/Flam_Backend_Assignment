@@ -1,0 +1,36 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "CLI-based background job queue system with worker processes, retries, and Dead Letter Queue",
+  "main": "src/index.js",
+  "bin": {
+    "queuectl": "./bin/queuectl.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:scenarios": "node test-scenarios.js",
+    "validate": "node validate.js",
+    "install-global": "npm link"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "sqlite3": "^5.1.6",
+    "uuid": "^9.0.1",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.3",
+    "inquirer": "^8.2.6"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["queue", "job", "worker", "cli", "background", "retry", "dlq"],
+  "author": "QueueCTL Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
